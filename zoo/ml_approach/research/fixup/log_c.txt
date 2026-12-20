@@ -1,0 +1,2 @@
+fix_h32x16_aug0.35_s0: trained in 210 s; fit R² on the error 0.273 0.181 0.226
+fix_h32x16_aug0.35_s0	joint 0.7264 (0.787 0.642 0.750)	equal-avg 0.5760	gamam-part alone 0.0031	snn alone 0.7383

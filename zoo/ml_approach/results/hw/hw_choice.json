@@ -1,0 +1,11 @@
+{
+ "name": "Q3_pot3",
+ "fmt": {
+  "p_bits": 6,
+  "f_bits": 8,
+  "trunk": "pot3",
+  "h_bits": 8,
+  "r_bits": 8
+ },
+ "qat_lr": 0.0002
+}

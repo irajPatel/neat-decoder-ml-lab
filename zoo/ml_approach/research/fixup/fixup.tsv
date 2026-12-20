@@ -1,0 +1,5 @@
+pair:gamam_np_s0	joint 0.7451 (0.807 0.677 0.752)	equal-avg 0.7659	gamam-part alone 0.7234	snn alone 0.7383
+pair:gamam_aug35_s0	joint 0.7591 (0.824 0.681 0.773)	equal-avg 0.7651	gamam-part alone 0.7301	snn alone 0.7383
+fix_h48x24_aug0.35_s0	joint 0.7266 (0.786 0.651 0.742)	equal-avg 0.5681	gamam-part alone -0.0310	snn alone 0.7383
+fix_h96x48_aug0.35_s0	joint 0.7216 (0.790 0.639 0.737)	equal-avg 0.5726	gamam-part alone -0.0180	snn alone 0.7383
+fix_h32x16_aug0.35_s0	joint 0.7264 (0.787 0.642 0.750)	equal-avg 0.5760	gamam-part alone 0.0031	snn alone 0.7383

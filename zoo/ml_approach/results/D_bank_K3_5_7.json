@@ -1,0 +1,29 @@
+{
+ "name": "D_bank_K3_5_7",
+ "sessions": {
+  "indy_20160622_01": {
+   "alpha": 0.0001,
+   "val": 0.5902072523625015,
+   "test": 0.5549074445266076,
+   "n_features": 288
+  },
+  "indy_20160630_01": {
+   "alpha": 0.01,
+   "val": 0.43185769350637004,
+   "test": 0.3281501542365658,
+   "n_features": 288
+  },
+  "indy_20170131_02": {
+   "alpha": 0.01,
+   "val": 0.5322465107964877,
+   "test": 0.5332866642284312,
+   "n_features": 288
+  }
+ },
+ "val_mean": 0.518103818888453,
+ "test_mean": 0.47211475433053485,
+ "family": "linear",
+ "note": "3 leaky integrators per electrode (cheaper)",
+ "n_features": 288,
+ "seconds": 22.7
+}

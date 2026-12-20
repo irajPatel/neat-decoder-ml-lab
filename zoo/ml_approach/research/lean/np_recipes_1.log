@@ -1,0 +1,12 @@
+r1long seed 0 (numpy, {'epochs': 20, 'qat_epochs': 10}): fit R² 0.9273 0.8854 0.9172 (319 s)
+r1long seed 1 (numpy, {'epochs': 20, 'qat_epochs': 10}): fit R² 0.9282 0.8787 0.9130 (318 s)
+r2reg seed 0 (numpy, {'dropout': 0.25, 'wd': 0.0001}): fit R² 0.9154 0.8508 0.8958 (177 s)
+r2reg seed 1 (numpy, {'dropout': 0.25, 'wd': 0.0001}): fit R² 0.9156 0.8524 0.8945 (174 s)
+r3both seed 0 (numpy, {'epochs': 20, 'qat_epochs': 10, 'dropout': 0.25, 'wd': 0.0001}): fit R² 0.9227 0.8715 0.9101 (318 s)
+r3both seed 1 (numpy, {'epochs': 20, 'qat_epochs': 10, 'dropout': 0.25, 'wd': 0.0001}): fit R² 0.9225 0.8724 0.9083 (315 s)
+gamam_r1long_s0	th (2, 1)	alone 0.7055	smart-1net mean 0.7675 min 0.7671 beat 0/6	equal-2net mean 0.7700 beat 0/15
+gamam_r1long_s1	th (2, 1)	alone 0.7015	smart-1net mean 0.7663 min 0.7660 beat 0/6	equal-2net mean 0.7691 beat 0/15
+gamam_r2reg_s0	th (2, 1)	alone 0.7337	smart-1net mean 0.7705 min 0.7699 beat 0/6	equal-2net mean 0.7719 beat 2/15
+gamam_r2reg_s1	th (2, 1)	alone 0.7245	smart-1net mean 0.7678 min 0.7674 beat 0/6	equal-2net mean 0.7699 beat 0/15
+gamam_r3both_s0	th (2, 1)	alone 0.7126	smart-1net mean 0.7675 min 0.7670 beat 0/6	equal-2net mean 0.7699 beat 0/15
+gamam_r3both_s1	th (2, 1)	alone 0.7067	smart-1net mean 0.7660 min 0.7655 beat 0/6	equal-2net mean 0.7688 beat 0/15

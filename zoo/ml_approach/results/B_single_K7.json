@@ -1,0 +1,29 @@
+{
+ "name": "B_single_K7",
+ "sessions": {
+  "indy_20160622_01": {
+   "alpha": 0.0001,
+   "val": 0.42442883751479943,
+   "test": 0.3975387215114738,
+   "n_features": 96
+  },
+  "indy_20160630_01": {
+   "alpha": 0.1,
+   "val": 0.24861997590907864,
+   "test": 0.18301841991651352,
+   "n_features": 96
+  },
+  "indy_20170131_02": {
+   "alpha": 0.1,
+   "val": 0.3616420627617268,
+   "test": 0.3580064376689492,
+   "n_features": 96
+  }
+ },
+ "val_mean": 0.34489695872853493,
+ "test_mean": 0.3128545263656455,
+ "family": "linear",
+ "note": "one leaky integrator, K=7",
+ "n_features": 96,
+ "seconds": 9.7
+}

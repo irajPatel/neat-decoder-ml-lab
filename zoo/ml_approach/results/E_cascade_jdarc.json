@@ -1,0 +1,29 @@
+{
+ "name": "E_cascade_jdarc",
+ "sessions": {
+  "indy_20160622_01": {
+   "alpha": 0.001,
+   "val": 0.6304697998146447,
+   "test": 0.5850251766007911,
+   "n_features": 480
+  },
+  "indy_20160630_01": {
+   "alpha": 0.1,
+   "val": 0.43715149301995776,
+   "test": 0.3412935782462563,
+   "n_features": 480
+  },
+  "indy_20170131_02": {
+   "alpha": 0.1,
+   "val": 0.5769333293767991,
+   "test": 0.5688029583809778,
+   "n_features": 480
+  }
+ },
+ "val_mean": 0.5481848740704672,
+ "test_mean": 0.49837390440934176,
+ "family": "linear",
+ "note": "4-stage cascade + slow low-pass (GamAM filter bank)",
+ "n_features": 480,
+ "seconds": 59.0
+}

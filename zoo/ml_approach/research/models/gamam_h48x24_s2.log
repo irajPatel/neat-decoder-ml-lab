@@ -1,0 +1,4 @@
+h48x24 seed 2: fit R² 0.9007 0.8341 0.8817 (246 s)
+ours_h48x24_s2 indy_20160622_01: test R² 0.7899
+ours_h48x24_s2 indy_20160630_01: test R² 0.6262
+ours_h48x24_s2 indy_20170131_02: test R² 0.7215

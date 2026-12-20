@@ -1,0 +1,29 @@
+{
+ "name": "F_boxcar_1to64",
+ "sessions": {
+  "indy_20160622_01": {
+   "alpha": 0.0001,
+   "val": 0.5606320370075012,
+   "test": 0.5157824631104355,
+   "n_features": 672
+  },
+  "indy_20160630_01": {
+   "alpha": 0.1,
+   "val": 0.4203724853900604,
+   "test": 0.3451622778309678,
+   "n_features": 672
+  },
+  "indy_20170131_02": {
+   "alpha": 0.1,
+   "val": 0.5260661332393649,
+   "test": 0.5438710861344397,
+   "n_features": 672
+  }
+ },
+ "val_mean": 0.5023568852123089,
+ "test_mean": 0.46827194235861436,
+ "family": "linear",
+ "note": "spike counts over 1..64 bins",
+ "n_features": 672,
+ "seconds": 44.2
+}

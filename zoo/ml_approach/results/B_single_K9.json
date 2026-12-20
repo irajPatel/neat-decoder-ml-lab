@@ -1,0 +1,29 @@
+{
+ "name": "B_single_K9",
+ "sessions": {
+  "indy_20160622_01": {
+   "alpha": 0.001,
+   "val": 0.1927435853317479,
+   "test": 0.15896141413930476,
+   "n_features": 96
+  },
+  "indy_20160630_01": {
+   "alpha": 0.1,
+   "val": 0.0841588724665403,
+   "test": -0.003414335105729638,
+   "n_features": 96
+  },
+  "indy_20170131_02": {
+   "alpha": 1,
+   "val": 0.12362666170680492,
+   "test": 0.11746751104129682,
+   "n_features": 96
+  }
+ },
+ "val_mean": 0.13350970650169772,
+ "test_mean": 0.09100486335829065,
+ "family": "linear",
+ "note": "one leaky integrator, K=9",
+ "n_features": 96,
+ "seconds": 9.9
+}

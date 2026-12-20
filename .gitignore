@@ -1,0 +1,9 @@
+/data/
+runs/
+results_local/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+zoo/d2/runs/
+zoo/d2/models/

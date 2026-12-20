@@ -1,0 +1,1 @@
+r1long seed 0 (numpy, {'epochs': 20, 'qat_epochs': 10}): fit R² 0.9273 0.8854 0.9172 (319 s)

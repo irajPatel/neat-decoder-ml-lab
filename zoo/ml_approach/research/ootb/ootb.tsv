@@ -1,0 +1,2 @@
+val	GRU H128 filt0 steps1500	0.7041
+val	GRU H128 filt1 steps1500	0.7178

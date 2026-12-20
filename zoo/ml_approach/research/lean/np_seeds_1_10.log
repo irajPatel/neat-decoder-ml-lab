@@ -1,0 +1,20 @@
+np seed 1 (numpy): fit R² 0.9231 0.8670 0.9058 (175 s)
+np seed 2 (numpy): fit R² 0.9236 0.8649 0.9041 (175 s)
+np seed 3 (numpy): fit R² 0.9211 0.8656 0.9040 (175 s)
+np seed 4 (numpy): fit R² 0.9219 0.8670 0.9060 (175 s)
+np seed 5 (numpy): fit R² 0.9249 0.8666 0.9035 (179 s)
+np seed 6 (numpy): fit R² 0.9224 0.8691 0.9061 (179 s)
+np seed 7 (numpy): fit R² 0.9233 0.8652 0.9057 (205 s)
+np seed 8 (numpy): fit R² 0.9226 0.8699 0.9046 (175 s)
+np seed 9 (numpy): fit R² 0.9216 0.8669 0.9049 (177 s)
+np seed 10 (numpy): fit R² 0.9207 0.8578 0.9007 (177 s)
+gamam_np_s1	th (2, 1)	alone 0.7176	smart-1net mean 0.7673 min 0.7667 beat 0/6	equal-2net mean 0.7694 beat 0/15
+gamam_np_s2	th (2, 1)	alone 0.7183	smart-1net mean 0.7674 min 0.7669 beat 0/6	equal-2net mean 0.7696 beat 0/15
+gamam_np_s3	th (2, 1)	alone 0.7164	smart-1net mean 0.7675 min 0.7670 beat 0/6	equal-2net mean 0.7698 beat 0/15
+gamam_np_s4	th (2, 1)	alone 0.7122	smart-1net mean 0.7662 min 0.7656 beat 0/6	equal-2net mean 0.7686 beat 0/15
+gamam_np_s5	th (2, 1)	alone 0.7123	smart-1net mean 0.7659 min 0.7654 beat 0/6	equal-2net mean 0.7687 beat 0/15
+gamam_np_s6	th (2, 1)	alone 0.7173	smart-1net mean 0.7679 min 0.7675 beat 0/6	equal-2net mean 0.7701 beat 0/15
+gamam_np_s7	th (2, 1)	alone 0.7150	smart-1net mean 0.7675 min 0.7670 beat 0/6	equal-2net mean 0.7698 beat 0/15
+gamam_np_s8	th (2, 1)	alone 0.7214	smart-1net mean 0.7693 min 0.7688 beat 0/6	equal-2net mean 0.7713 beat 0/15
+gamam_np_s9	th (2, 1)	alone 0.7165	smart-1net mean 0.7673 min 0.7668 beat 0/6	equal-2net mean 0.7698 beat 0/15
+gamam_np_s10	th (2, 1)	alone 0.7210	smart-1net mean 0.7687 min 0.7683 beat 0/6	equal-2net mean 0.7708 beat 0/15

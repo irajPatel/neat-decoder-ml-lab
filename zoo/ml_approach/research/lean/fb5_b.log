@@ -1,0 +1,6 @@
+fb5_s0_b: features 100 (KS (3, 4, 5, 6, 8), f_bits 5); F changes per bin 28.7
+  dead-band (0, 1): alone 0.7281 | mix 0.7739 (min 0.7730, pass 100 %) | sent L1 29.2 L2 34.5 RO 5.1 | cycles 90 | power est. 3.78 µW before layout
+  dead-band (0, 2): alone 0.7258 | mix 0.7735 (min 0.7726, pass 100 %) | sent L1 29.2 L2 27.9 RO 5.0 | cycles 83 | power est. 3.60 µW before layout
+  dead-band (0, 3): alone 0.7252 | mix 0.7734 (min 0.7726, pass 100 %) | sent L1 29.2 L2 22.2 RO 4.7 | cycles 77 | power est. 3.45 µW before layout
+  dead-band (1, 1): alone 0.6914 | mix 0.7691 (min 0.7684, pass 0 %) | sent L1 6.3 L2 33.9 RO 5.2 | cycles 66 | power est. 2.08 µW before layout
+  dead-band (1, 2): alone 0.6902 | mix 0.7690 (min 0.7682, pass 0 %) | sent L1 6.3 L2 23.7 RO 5.0 | cycles 56 | power est. 1.80 µW before layout

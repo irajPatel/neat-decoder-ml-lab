@@ -1,0 +1,39 @@
+
+=== indy_20160622_01: team test R² 0.834  per axis x 0.841 y 0.828
+  train vel sd x 0.276 y 0.139  mean x -0.000 y -0.000  speed med 0.015  events/bin 7.43
+  val   vel sd x 0.344 y 0.183  mean x +0.000 y +0.000  speed med 0.055  events/bin 8.29
+  test  vel sd x 0.310 y 0.157  mean x -0.000 y -0.000  speed med 0.025  events/bin 7.93
+  win 0: R² x 0.882 y 0.870 | label sd x 0.373 y 0.198 | best gain x 1.07 y 1.04 | best lag (bins, + = pred late) x 0 y 0 | events/bin 8.54
+  win 1: R² x 0.824 y 0.779 | label sd x 0.301 y 0.151 | best gain x 0.97 y 1.02 | best lag (bins, + = pred late) x 0 y 5 | events/bin 8.48
+  win 2: R² x 0.829 y 0.788 | label sd x 0.223 y 0.121 | best gain x 0.99 y 0.94 | best lag (bins, + = pred late) x 5 y 0 | events/bin 7.87
+  win 3: R² x 0.853 y 0.836 | label sd x 0.329 y 0.169 | best gain x 1.03 y 0.98 | best lag (bins, + = pred late) x 5 y 5 | events/bin 7.66
+  win 4: R² x 0.823 y 0.863 | label sd x 0.329 y 0.159 | best gain x 1.11 y 1.02 | best lag (bins, + = pred late) x 5 y 5 | events/bin 7.53
+  win 5: R² x 0.803 y 0.766 | label sd x 0.282 y 0.130 | best gain x 1.04 y 0.88 | best lag (bins, + = pred late) x 10 y 5 | events/bin 7.50
+  channels: active in train 94, in test 94; rate change test vs train: median 10 %, >50 %: 3 channels
+  biggest changes (channel: train -> val -> test, spikes/bin): 92: 0.136->0.176->0.186, 68: 0.111->0.094->0.074, 66: 0.132->0.099->0.095, 32: 0.107->0.157->0.140, 79: 0.077->0.097->0.109, 8: 0.057->0.092->0.088, 44: 0.060->0.095->0.088, 87: 0.057->0.079->0.084
+
+=== indy_20160630_01: team test R² 0.702  per axis x 0.616 y 0.788
+  train vel sd x 0.327 y 0.308  mean x +0.000 y -0.000  speed med 0.103  events/bin 5.49
+  val   vel sd x 0.332 y 0.285  mean x -0.001 y +0.000  speed med 0.071  events/bin 5.33
+  test  vel sd x 0.274 y 0.244  mean x +0.000 y +0.000  speed med 0.040  events/bin 4.88
+  win 0: R² x 0.641 y 0.753 | label sd x 0.302 y 0.276 | best gain x 0.93 y 1.02 | best lag (bins, + = pred late) x -5 y -5 | events/bin 5.15
+  win 1: R² x 0.558 y 0.773 | label sd x 0.227 y 0.219 | best gain x 0.85 y 0.88 | best lag (bins, + = pred late) x -5 y -5 | events/bin 4.42
+  win 2: R² x 0.609 y 0.839 | label sd x 0.260 y 0.273 | best gain x 0.85 y 1.03 | best lag (bins, + = pred late) x -5 y -5 | events/bin 5.10
+  win 3: R² x 0.620 y 0.816 | label sd x 0.273 y 0.231 | best gain x 0.99 y 0.97 | best lag (bins, + = pred late) x -5 y 0 | events/bin 4.79
+  win 4: R² x 0.618 y 0.774 | label sd x 0.293 y 0.217 | best gain x 0.91 y 0.92 | best lag (bins, + = pred late) x -5 y -5 | events/bin 4.92
+  win 5: R² x 0.624 y 0.769 | label sd x 0.283 y 0.238 | best gain x 1.10 y 0.97 | best lag (bins, + = pred late) x -5 y -5 | events/bin 4.89
+  channels: active in train 89, in test 88; rate change test vs train: median 12 %, >50 %: 3 channels
+  biggest changes (channel: train -> val -> test, spikes/bin): 71: 0.168->0.146->0.130, 30: 0.127->0.107->0.090, 44: 0.058->0.040->0.028, 29: 0.154->0.155->0.131, 87: 0.167->0.162->0.144, 67: 0.113->0.103->0.090, 43: 0.213->0.208->0.192, 79: 0.140->0.129->0.119
+
+=== indy_20170131_02: team test R² 0.793  per axis x 0.801 y 0.785
+  train vel sd x 0.301 y 0.260  mean x +0.000 y +0.000  speed med 0.069  events/bin 4.12
+  val   vel sd x 0.283 y 0.248  mean x -0.000 y -0.000  speed med 0.064  events/bin 3.85
+  test  vel sd x 0.297 y 0.233  mean x -0.001 y +0.001  speed med 0.048  events/bin 3.71
+  win 0: R² x 0.840 y 0.794 | label sd x 0.317 y 0.253 | best gain x 1.06 y 0.87 | best lag (bins, + = pred late) x 0 y 0 | events/bin 3.77
+  win 1: R² x 0.748 y 0.667 | label sd x 0.336 y 0.208 | best gain x 1.00 y 0.84 | best lag (bins, + = pred late) x 0 y 0 | events/bin 3.77
+  win 2: R² x 0.817 y 0.800 | label sd x 0.318 y 0.244 | best gain x 0.91 y 0.96 | best lag (bins, + = pred late) x 0 y 0 | events/bin 3.69
+  win 3: R² x 0.664 y 0.786 | label sd x 0.231 y 0.232 | best gain x 0.81 y 0.94 | best lag (bins, + = pred late) x 5 y 0 | events/bin 3.60
+  win 4: R² x 0.754 y 0.851 | label sd x 0.230 y 0.259 | best gain x 0.85 y 0.97 | best lag (bins, + = pred late) x 0 y 0 | events/bin 3.78
+  win 5: R² x 0.897 y 0.765 | label sd x 0.328 y 0.194 | best gain x 1.04 y 0.85 | best lag (bins, + = pred late) x 0 y 0 | events/bin 3.65
+  channels: active in train 96, in test 95; rate change test vs train: median 13 %, >50 %: 2 channels
+  biggest changes (channel: train -> val -> test, spikes/bin): 18: 0.089->0.060->0.056, 22: 0.101->0.082->0.079, 57: 0.066->0.052->0.048, 75: 0.132->0.118->0.115, 26: 0.039->0.028->0.023, 55: 0.048->0.040->0.033, 65: 0.062->0.055->0.049, 20: 0.066->0.062->0.053

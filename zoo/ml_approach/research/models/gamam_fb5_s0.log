@@ -1,0 +1,5 @@
+fb5 seed 0 (f_bits 5, KS (3, 4, 5, 6, 8)): fit R² 0.9154 0.8529 0.8885 (273 s)
+fb5_s0: features 100 (KS (3, 4, 5, 6, 8), f_bits 5); F changes per bin 28.7
+  dead-band (0, 0): alone 0.7289 | mix 0.7740 (min 0.7732, pass 100 %) | sent L1 29.2 L2 41.9 RO 5.2 | cycles 97 | power est. 3.98 µW before layout
+  dead-band (2, 1): alone 0.6171 | mix 0.7597 (min 0.7590, pass 0 %) | sent L1 2.5 L2 26.8 RO 5.4 | cycles 56 | power est. 1.61 µW before layout
+  dead-band (4, 2): alone 0.3427 | mix 0.7251 (min 0.7231, pass 0 %) | sent L1 0.7 L2 12.2 RO 5.9 | cycles 40 | power est. 1.09 µW before layout

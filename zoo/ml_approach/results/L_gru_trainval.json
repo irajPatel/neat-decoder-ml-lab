@@ -1,0 +1,21 @@
+{
+ "name": "L_gru_trainval",
+ "sessions": {
+  "indy_20160622_01": {
+   "val": 0.7573505312093705,
+   "test": 0.7519312600893352
+  },
+  "indy_20160630_01": {
+   "val": 0.6657149638161631,
+   "test": 0.6225583937997252
+  },
+  "indy_20170131_02": {
+   "val": 0.7037538677900781,
+   "test": 0.7263437986537641
+  }
+ },
+ "val_mean": 0.7089397876052038,
+ "test_mean": 0.7002778175142748,
+ "family": "final recipe",
+ "note": "GRU retrained on train+val; 'val' = notebook 03 estimate"
+}

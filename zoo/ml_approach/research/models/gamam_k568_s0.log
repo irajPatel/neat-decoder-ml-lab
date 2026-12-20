@@ -1,0 +1,5 @@
+k568 seed 0 (f_bits 8, KS (5, 6, 8)): fit R² 0.9112 0.8481 0.8831 (236 s)
+k568_s0: features 60 (KS (5, 6, 8), f_bits 8); F changes per bin 42.4
+  dead-band (0, 0): alone 0.7107 | mix 0.7694 (min 0.7686, pass 0 %) | sent L1 42.8 L2 37.5 RO 5.7 | cycles 107 | power est. 3.73 µW before layout
+  dead-band (2, 1): alone 0.7084 | mix 0.7690 (min 0.7682, pass 0 %) | sent L1 15.1 L2 31.3 RO 5.7 | cycles 73 | power est. 2.23 µW before layout
+  dead-band (4, 2): alone 0.7065 | mix 0.7692 (min 0.7684, pass 0 %) | sent L1 7.6 L2 26.2 RO 5.6 | cycles 60 | power est. 1.73 µW before layout

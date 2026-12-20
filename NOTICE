@@ -1,0 +1,24 @@
+neat-decoder-ml-lab
+Copyright 2026 IrajPatel (team of the NEAT Open Hardware Challenge)
+
+Most of this lab is IrajPatel's own work (neatkit/, templates/, setup/, colab/, docs/, zoo/ml_approach/,
+zoo/gamam_lean_chip/, zoo/final_try/, zoo/triad_mix/). zoo/d2/ and zoo/final_try/pipeline/ are modified versions of
+Apache-2.0 releases from the NEAT Open Hardware Challenge (github.com/neat-symposium/neat-open-hardware-challenge).
+The original notices are kept in every file; files changed by IrajPatel say so in their first lines
+("Modified by IrajPatel ..."). data_tools/prepare_data.py and make_sandbox.py are the NEAT organisers' scripts,
+unchanged. Research scripts in zoo/ that rebuild other teams' published models say whose model they rebuild.
+
+  - Hyper Grey (Hyper Grey 3, "Three-bank directional readout"), github.com/Pulkit-10-0/hyper-grey-neat,
+    commit fe948f3: the whole pipeline in zoo/d2/pipeline/, and the circuit it generates for.
+  - MASIHA: the spiking circuit and integer model the pipeline builds on, and the sparse training method.
+  - J.d'Arc: the GamAM-MLP filter network the filter banks build on.
+  - Akshobhya: the training recipe of the 80-neuron spiking members.
+  - smallwave: the column design of the filter ROMs.
+  - KS² (github.com/Krithik4/neat-ks2-decoder, commit c73c9ae): the firing-rate penalty (--rate_pen) tested here.
+  - NEAT organisers: the challenge framework, data preparation (data_tools/), the starter circuit our GamAM chip
+    grew from, and evaluation.
+
+Data: O'Doherty, Cardoso, Makin and Sabes, "Nonhuman Primate Reaching with Multichannel Sensorimotor Cortex
+Electrophysiology", Zenodo 583331, CC-BY 4.0. Not included in this repository.
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).

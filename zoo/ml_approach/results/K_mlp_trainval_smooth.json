@@ -1,0 +1,24 @@
+{
+ "name": "K_mlp_trainval_smooth",
+ "sessions": {
+  "indy_20160622_01": {
+   "val": 0.8026725190336672,
+   "test": 0.8032021978305968,
+   "test_unsmoothed": 0.7989251810741317
+  },
+  "indy_20160630_01": {
+   "val": 0.6802193305180011,
+   "test": 0.6484819733121092,
+   "test_unsmoothed": 0.6470665049140714
+  },
+  "indy_20170131_02": {
+   "val": 0.7328806243798558,
+   "test": 0.7466778628746324,
+   "test_unsmoothed": 0.7462169113600281
+  }
+ },
+ "val_mean": 0.7385908246438414,
+ "test_mean": 0.7327873446724462,
+ "family": "final recipe",
+ "note": "MLP (seed 0) retrained on train+val, output smoothing k from val; 'val' = notebook 03 estimate"
+}

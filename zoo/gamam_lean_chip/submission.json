@@ -1,0 +1,60 @@
+{
+ "team": "TBD",
+ "design": "GamAM-HW LEAN: filter bank + power-of-two MLP fed only changed inputs",
+ "category": "per-session weights loaded through the configuration port, shared trunk fixed in the circuit",
+ "rtl": [
+  "rtl/neat_decoder.v",
+  "rtl/neat_cfg.v",
+  "rtl/neat_ev.v",
+  "rtl/neat_fb.v",
+  "rtl/neat_send.v",
+  "rtl/neat_trunk.v",
+  "rtl/neat_ro.v",
+  "rtl/neat_icg.v"
+ ],
+ "clock_period_ns": 200,
+ "utilisation_pct": 20,
+ "sessions": {
+  "indy_20160622_01": {
+   "affine": {
+    "x": [
+     1.232303202713698e-05,
+     -0.001029401385918378
+    ],
+    "y": [
+     5.263615747046746e-06,
+     0.0019749808854774694
+    ]
+   }
+  },
+  "indy_20160630_01": {
+   "affine": {
+    "x": [
+     2.3099561406509653e-05,
+     0.0031838839497435535
+    ],
+    "y": [
+     1.774598588582225e-05,
+     0.0001540948314275826
+    ]
+   }
+  },
+  "indy_20170131_02": {
+   "affine": {
+    "x": [
+     1.8044298944647058e-05,
+     -0.006019337910926076
+    ],
+    "y": [
+     1.2738211453943633e-05,
+     0.005059608822143947
+    ]
+   }
+  }
+ },
+ "pipeline": {
+  "train": "pipeline/run_pipeline.sh train {data_dir}",
+  "generate": "pipeline/run_pipeline.sh generate {session}"
+ },
+ "notes": "Work in progress (LEAN copy of GamAM-HW): the trunk keeps its sums between bins and takes only inputs that changed by more than a dead-band (2 for features, 1 for layer-1 values); the read-out takes only nonzero inputs."
+}

@@ -1,0 +1,4 @@
+  indy_20160622_01: val R² 0.7757 (last loss 0.125, 610 s)
+  indy_20160630_01: val R² 0.6670 (last loss 0.120, 1207 s)
+  indy_20170131_02: val R² 0.6697 (last loss 0.048, 1799 s)
+val	GRU H128 filt0 steps1500	0.7041

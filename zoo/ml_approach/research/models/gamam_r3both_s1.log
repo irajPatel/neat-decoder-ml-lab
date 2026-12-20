@@ -1,0 +1,1 @@
+r3both seed 1 (numpy, {'epochs': 20, 'qat_epochs': 10, 'dropout': 0.25, 'wd': 0.0001}): fit R² 0.9225 0.8724 0.9083 (315 s)

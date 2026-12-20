@@ -1,0 +1,29 @@
+{
+ "name": "C_bank_K2to8",
+ "sessions": {
+  "indy_20160622_01": {
+   "alpha": 0.0001,
+   "val": 0.6309128958474204,
+   "test": 0.5839764035204396,
+   "n_features": 672
+  },
+  "indy_20160630_01": {
+   "alpha": 0.1,
+   "val": 0.43079277094903684,
+   "test": 0.3387417863568442,
+   "n_features": 672
+  },
+  "indy_20170131_02": {
+   "alpha": 0.01,
+   "val": 0.5643578258459172,
+   "test": 0.5552903020223391,
+   "n_features": 672
+  }
+ },
+ "val_mean": 0.5420211642141248,
+ "test_mean": 0.49266949729987425,
+ "family": "linear",
+ "note": "7 leaky integrators per electrode",
+ "n_features": 672,
+ "seconds": 36.7
+}

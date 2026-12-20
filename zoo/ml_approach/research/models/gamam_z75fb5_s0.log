@@ -1,0 +1,5 @@
+z75fb5 seed 0 (f_bits 5, KS (3, 4, 5, 6, 8), zero 0.75): nonzero weights L1 0.25 L2 0.25; fit R² 0.8718 0.7877 0.8204 (277 s)
+z75fb5_s0: features 100 (KS (3, 4, 5, 6, 8), f_bits 5); F changes per bin 29.3
+  dead-band (0, 0): alone 0.7238 | mix 0.7710 (min 0.7702, pass 0 %) | sent L1 29.9 L2 46.7 RO 5.6 | cycles 103 | power est. 4.16 µW before layout
+  dead-band (0, 2): alone 0.7222 | mix 0.7708 (min 0.7700, pass 0 %) | sent L1 29.9 L2 29.8 RO 5.4 | cycles 86 | power est. 3.71 µW before layout
+  dead-band (0, 3): alone 0.7194 | mix 0.7705 (min 0.7697, pass 0 %) | sent L1 29.9 L2 24.1 RO 5.2 | cycles 80 | power est. 3.56 µW before layout

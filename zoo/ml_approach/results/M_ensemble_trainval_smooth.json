@@ -1,0 +1,30 @@
+{
+ "name": "M_ensemble_trainval_smooth",
+ "sessions": {
+  "indy_20160622_01": {
+   "val": 0.8148544774123925,
+   "test": 0.8159009993067399,
+   "test_unsmoothed": 0.8130951264219995,
+   "lambda": 0.7000000000000001,
+   "k_smooth": 1
+  },
+  "indy_20160630_01": {
+   "val": 0.7119570647270851,
+   "test": 0.6855670350823628,
+   "test_unsmoothed": 0.6881632390402593,
+   "lambda": 0.55,
+   "k_smooth": 1
+  },
+  "indy_20170131_02": {
+   "val": 0.7588173279098889,
+   "test": 0.7686793565005884,
+   "test_unsmoothed": 0.7749636998449978,
+   "lambda": 0.6000000000000001,
+   "k_smooth": 2
+  }
+ },
+ "val_mean": 0.7618762900164556,
+ "test_mean": 0.7567157969632303,
+ "family": "final recipe",
+ "note": "MLP+GRU retrained on train+val, lambda from nb03, output smoothing; 'val' = nb03 ensemble estimate"
+}

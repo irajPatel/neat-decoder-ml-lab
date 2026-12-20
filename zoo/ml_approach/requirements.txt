@@ -1,0 +1,9 @@
+# Python 3.12. Versions pinned: the training must give the same bits on every run (see README, section 4).
+# torch: the CPU build, e.g. pip install torch==2.2.2 --index-url https://download.pytorch.org/whl/cpu
+numpy==1.26.4          # keep NumPy < 2: torch 2.2.2 is built for NumPy 1.x
+h5py==3.16.0           # only for data/prepare_data.py (raw .mat files)
+torch==2.2.2
+# notebooks and plots only
+matplotlib==3.11.2
+contourpy==1.3.3       # 1.4 needs NumPy >= 2, which breaks torch 2.2.2
+ipykernel==7.4.0

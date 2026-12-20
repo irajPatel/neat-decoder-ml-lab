@@ -1,0 +1,3 @@
+aug35h64_s0: features 100 (KS (3, 4, 5, 6, 8), f_bits 8); F changes per bin 70.5
+  dead-band (2, 1): alone 0.7280 | mix 0.7685 (min 0.7675, pass 0 %) | sent L1 31.4 L2 23.8 RO 4.6 | cycles 81 | power est. 2.85 µW before layout
+  dead-band (4, 2): alone 0.7154 | mix 0.7663 (min 0.7653, pass 0 %) | sent L1 18.4 L2 21.7 RO 4.6 | cycles 66 | power est. 2.13 µW before layout

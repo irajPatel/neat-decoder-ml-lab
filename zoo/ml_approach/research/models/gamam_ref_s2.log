@@ -1,0 +1,4 @@
+ref seed 2: fit R² 0.9223 0.8654 0.9020 (290 s)
+ours_s2 indy_20160622_01: test R² 0.7978
+ours_s2 indy_20160630_01: test R² 0.6487
+ours_s2 indy_20170131_02: test R² 0.7341

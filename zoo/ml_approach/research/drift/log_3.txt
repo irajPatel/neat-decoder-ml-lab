@@ -1,0 +1,1 @@
+s0_aug0.0_ac0_drop0.5	val 0.7486 (0.822 0.701 0.722)	test nan (nan nan nan)	190 s

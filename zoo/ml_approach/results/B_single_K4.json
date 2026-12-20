@@ -1,0 +1,29 @@
+{
+ "name": "B_single_K4",
+ "sessions": {
+  "indy_20160622_01": {
+   "alpha": 0.0001,
+   "val": 0.4179508427916107,
+   "test": 0.3797661036301076,
+   "n_features": 96
+  },
+  "indy_20160630_01": {
+   "alpha": 0.01,
+   "val": 0.37698849480276525,
+   "test": 0.29803434173355603,
+   "n_features": 96
+  },
+  "indy_20170131_02": {
+   "alpha": 0.1,
+   "val": 0.3219587540942316,
+   "test": 0.3599687493885162,
+   "n_features": 96
+  }
+ },
+ "val_mean": 0.3722993638962025,
+ "test_mean": 0.3459230649173933,
+ "family": "linear",
+ "note": "one leaky integrator, K=4",
+ "n_features": 96,
+ "seconds": 9.9
+}

@@ -1,0 +1,24 @@
+{
+ "name": "H_gamam",
+ "sessions": {
+  "indy_20160622_01": {
+   "val": 0.8128667616032468,
+   "test": 0.7805124629019373
+  },
+  "indy_20160630_01": {
+   "val": 0.678331735041006,
+   "test": 0.6100970022720619
+  },
+  "indy_20170131_02": {
+   "val": 0.7065727497463308,
+   "test": 0.6896280426687649
+  }
+ },
+ "val_mean": 0.7325904154635278,
+ "test_mean": 0.6934125026142547,
+ "family": "nonlinear",
+ "note": "projection 96->20 per session, shared MLP 100->96->48, read-out per session",
+ "shared_params": 14352,
+ "per_session_params": 2018,
+ "seconds": 54
+}

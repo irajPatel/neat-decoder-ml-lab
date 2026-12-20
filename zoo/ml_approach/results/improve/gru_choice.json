@@ -1,0 +1,4 @@
+{
+ "steps": 3000,
+ "why": "G1 (6000 steps) does not beat G0 (3000 steps) by the keep rule"
+}

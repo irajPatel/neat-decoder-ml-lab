@@ -1,0 +1,9 @@
+{
+ "cfg": {},
+ "kind": "leaky",
+ "drift": null,
+ "multi": false,
+ "output_filter": null,
+ "kept": [],
+ "why": "R0 unchanged: no idea passed the keep rule"
+}

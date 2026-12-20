@@ -1,0 +1,718 @@
+[
+ {
+  "members": [
+   "baseline"
+  ],
+  "r2": 0.7259,
+  "per_session": [
+   0.7633,
+   0.6369,
+   0.7774
+  ]
+ },
+ {
+  "members": [
+   "jdarc_1"
+  ],
+  "r2": 0.7442,
+  "per_session": [
+   0.8046,
+   0.6552,
+   0.7729
+  ]
+ },
+ {
+  "members": [
+   "masiha_1"
+  ],
+  "r2": 0.7381,
+  "per_session": [
+   0.7792,
+   0.6635,
+   0.7716
+  ]
+ },
+ {
+  "members": [
+   "ours_s0"
+  ],
+  "r2": 0.7328,
+  "per_session": [
+   0.7995,
+   0.664,
+   0.735
+  ]
+ },
+ {
+  "members": [
+   "ours_s1"
+  ],
+  "r2": 0.7199,
+  "per_session": [
+   0.785,
+   0.6575,
+   0.7172
+  ]
+ },
+ {
+  "members": [
+   "smallwave_1"
+  ],
+  "r2": 0.7307,
+  "per_session": [
+   0.7688,
+   0.6567,
+   0.7666
+  ]
+ },
+ {
+  "members": [
+   "baseline",
+   "jdarc_1"
+  ],
+  "r2": 0.7575,
+  "per_session": [
+   0.8113,
+   0.6725,
+   0.7887
+  ]
+ },
+ {
+  "members": [
+   "baseline",
+   "masiha_1"
+  ],
+  "r2": 0.7434,
+  "per_session": [
+   0.7812,
+   0.6677,
+   0.7814
+  ]
+ },
+ {
+  "members": [
+   "baseline",
+   "ours_s0"
+  ],
+  "r2": 0.7453,
+  "per_session": [
+   0.8036,
+   0.6743,
+   0.7581
+  ]
+ },
+ {
+  "members": [
+   "baseline",
+   "ours_s1"
+  ],
+  "r2": 0.7324,
+  "per_session": [
+   0.7888,
+   0.6648,
+   0.7437
+  ]
+ },
+ {
+  "members": [
+   "baseline",
+   "smallwave_1"
+  ],
+  "r2": 0.7338,
+  "per_session": [
+   0.7708,
+   0.6576,
+   0.773
+  ]
+ },
+ {
+  "members": [
+   "jdarc_1",
+   "masiha_1"
+  ],
+  "r2": 0.7625,
+  "per_session": [
+   0.8156,
+   0.6807,
+   0.7911
+  ]
+ },
+ {
+  "members": [
+   "jdarc_1",
+   "ours_s0"
+  ],
+  "r2": 0.7502,
+  "per_session": [
+   0.8079,
+   0.6731,
+   0.7695
+  ]
+ },
+ {
+  "members": [
+   "jdarc_1",
+   "ours_s1"
+  ],
+  "r2": 0.7379,
+  "per_session": [
+   0.7944,
+   0.6629,
+   0.7565
+  ]
+ },
+ {
+  "members": [
+   "jdarc_1",
+   "smallwave_1"
+  ],
+  "r2": 0.7612,
+  "per_session": [
+   0.8131,
+   0.68,
+   0.7904
+  ]
+ },
+ {
+  "members": [
+   "masiha_1",
+   "ours_s0"
+  ],
+  "r2": 0.7511,
+  "per_session": [
+   0.8071,
+   0.681,
+   0.7652
+  ]
+ },
+ {
+  "members": [
+   "masiha_1",
+   "ours_s1"
+  ],
+  "r2": 0.7376,
+  "per_session": [
+   0.7924,
+   0.6696,
+   0.7509
+  ]
+ },
+ {
+  "members": [
+   "masiha_1",
+   "smallwave_1"
+  ],
+  "r2": 0.7431,
+  "per_session": [
+   0.7809,
+   0.6698,
+   0.7786
+  ]
+ },
+ {
+  "members": [
+   "ours_s0",
+   "ours_s1"
+  ],
+  "r2": 0.7513,
+  "per_session": [
+   0.8114,
+   0.6912,
+   0.7513
+  ]
+ },
+ {
+  "members": [
+   "ours_s0",
+   "smallwave_1"
+  ],
+  "r2": 0.7516,
+  "per_session": [
+   0.8071,
+   0.6814,
+   0.7663
+  ]
+ },
+ {
+  "members": [
+   "ours_s1",
+   "smallwave_1"
+  ],
+  "r2": 0.7398,
+  "per_session": [
+   0.7929,
+   0.6732,
+   0.7534
+  ]
+ },
+ {
+  "members": [
+   "baseline",
+   "jdarc_1",
+   "masiha_1"
+  ],
+  "r2": 0.7626,
+  "per_session": [
+   0.8148,
+   0.6816,
+   0.7915
+  ]
+ },
+ {
+  "members": [
+   "baseline",
+   "jdarc_1",
+   "ours_s0"
+  ],
+  "r2": 0.7521,
+  "per_session": [
+   0.8081,
+   0.6762,
+   0.7721
+  ]
+ },
+ {
+  "members": [
+   "baseline",
+   "jdarc_1",
+   "ours_s1"
+  ],
+  "r2": 0.7396,
+  "per_session": [
+   0.7942,
+   0.6655,
+   0.7591
+  ]
+ },
+ {
+  "members": [
+   "baseline",
+   "jdarc_1",
+   "smallwave_1"
+  ],
+  "r2": 0.7588,
+  "per_session": [
+   0.8109,
+   0.6777,
+   0.7879
+  ]
+ },
+ {
+  "members": [
+   "baseline",
+   "masiha_1",
+   "ours_s0"
+  ],
+  "r2": 0.7506,
+  "per_session": [
+   0.8068,
+   0.6802,
+   0.7648
+  ]
+ },
+ {
+  "members": [
+   "baseline",
+   "masiha_1",
+   "ours_s1"
+  ],
+  "r2": 0.7375,
+  "per_session": [
+   0.7922,
+   0.6694,
+   0.7509
+  ]
+ },
+ {
+  "members": [
+   "baseline",
+   "masiha_1",
+   "smallwave_1"
+  ],
+  "r2": 0.7416,
+  "per_session": [
+   0.779,
+   0.668,
+   0.7779
+  ]
+ },
+ {
+  "members": [
+   "baseline",
+   "ours_s0",
+   "ours_s1"
+  ],
+  "r2": 0.7489,
+  "per_session": [
+   0.8077,
+   0.6854,
+   0.7535
+  ]
+ },
+ {
+  "members": [
+   "baseline",
+   "ours_s0",
+   "smallwave_1"
+  ],
+  "r2": 0.7496,
+  "per_session": [
+   0.8061,
+   0.6798,
+   0.7631
+  ]
+ },
+ {
+  "members": [
+   "baseline",
+   "ours_s1",
+   "smallwave_1"
+  ],
+  "r2": 0.7374,
+  "per_session": [
+   0.7922,
+   0.6706,
+   0.7494
+  ]
+ },
+ {
+  "members": [
+   "jdarc_1",
+   "masiha_1",
+   "ours_s0"
+  ],
+  "r2": 0.7554,
+  "per_session": [
+   0.8095,
+   0.6803,
+   0.7762
+  ]
+ },
+ {
+  "members": [
+   "jdarc_1",
+   "masiha_1",
+   "ours_s1"
+  ],
+  "r2": 0.7426,
+  "per_session": [
+   0.7955,
+   0.6689,
+   0.7633
+  ]
+ },
+ {
+  "members": [
+   "jdarc_1",
+   "masiha_1",
+   "smallwave_1"
+  ],
+  "r2": 0.7635,
+  "per_session": [
+   0.8148,
+   0.683,
+   0.7927
+  ]
+ },
+ {
+  "members": [
+   "jdarc_1",
+   "ours_s0",
+   "ours_s1"
+  ],
+  "r2": 0.7497,
+  "per_session": [
+   0.8063,
+   0.681,
+   0.7617
+  ]
+ },
+ {
+  "members": [
+   "jdarc_1",
+   "ours_s0",
+   "smallwave_1"
+  ],
+  "r2": 0.7557,
+  "per_session": [
+   0.8094,
+   0.6805,
+   0.7771
+  ]
+ },
+ {
+  "members": [
+   "jdarc_1",
+   "ours_s1",
+   "smallwave_1"
+  ],
+  "r2": 0.7438,
+  "per_session": [
+   0.7957,
+   0.6706,
+   0.765
+  ]
+ },
+ {
+  "members": [
+   "masiha_1",
+   "ours_s0",
+   "ours_s1"
+  ],
+  "r2": 0.7518,
+  "per_session": [
+   0.8087,
+   0.6873,
+   0.7595
+  ]
+ },
+ {
+  "members": [
+   "masiha_1",
+   "ours_s0",
+   "smallwave_1"
+  ],
+  "r2": 0.753,
+  "per_session": [
+   0.8074,
+   0.6829,
+   0.7688
+  ]
+ },
+ {
+  "members": [
+   "masiha_1",
+   "ours_s1",
+   "smallwave_1"
+  ],
+  "r2": 0.7401,
+  "per_session": [
+   0.7931,
+   0.672,
+   0.7551
+  ]
+ },
+ {
+  "members": [
+   "ours_s0",
+   "ours_s1",
+   "smallwave_1"
+  ],
+  "r2": 0.7537,
+  "per_session": [
+   0.8094,
+   0.6895,
+   0.7621
+  ]
+ },
+ {
+  "members": [
+   "baseline",
+   "jdarc_1",
+   "masiha_1",
+   "ours_s0"
+  ],
+  "r2": 0.7547,
+  "per_session": [
+   0.8096,
+   0.6798,
+   0.7746
+  ]
+ },
+ {
+  "members": [
+   "baseline",
+   "jdarc_1",
+   "masiha_1",
+   "ours_s1"
+  ],
+  "r2": 0.7421,
+  "per_session": [
+   0.7957,
+   0.6688,
+   0.7617
+  ]
+ },
+ {
+  "members": [
+   "baseline",
+   "jdarc_1",
+   "masiha_1",
+   "smallwave_1"
+  ],
+  "r2": 0.7611,
+  "per_session": [
+   0.8128,
+   0.6809,
+   0.7895
+  ]
+ },
+ {
+  "members": [
+   "baseline",
+   "jdarc_1",
+   "ours_s0",
+   "ours_s1"
+  ],
+  "r2": 0.7488,
+  "per_session": [
+   0.8057,
+   0.6808,
+   0.7598
+  ]
+ },
+ {
+  "members": [
+   "baseline",
+   "jdarc_1",
+   "ours_s0",
+   "smallwave_1"
+  ],
+  "r2": 0.7538,
+  "per_session": [
+   0.8088,
+   0.6795,
+   0.7731
+  ]
+ },
+ {
+  "members": [
+   "baseline",
+   "jdarc_1",
+   "ours_s1",
+   "smallwave_1"
+  ],
+  "r2": 0.7416,
+  "per_session": [
+   0.7955,
+   0.669,
+   0.7603
+  ]
+ },
+ {
+  "members": [
+   "baseline",
+   "masiha_1",
+   "ours_s0",
+   "ours_s1"
+  ],
+  "r2": 0.7506,
+  "per_session": [
+   0.8086,
+   0.6859,
+   0.7572
+  ]
+ },
+ {
+  "members": [
+   "baseline",
+   "masiha_1",
+   "ours_s0",
+   "smallwave_1"
+  ],
+  "r2": 0.7514,
+  "per_session": [
+   0.8071,
+   0.6817,
+   0.7655
+  ]
+ },
+ {
+  "members": [
+   "baseline",
+   "masiha_1",
+   "ours_s1",
+   "smallwave_1"
+  ],
+  "r2": 0.7385,
+  "per_session": [
+   0.7931,
+   0.6707,
+   0.7516
+  ]
+ },
+ {
+  "members": [
+   "baseline",
+   "ours_s0",
+   "ours_s1",
+   "smallwave_1"
+  ],
+  "r2": 0.7508,
+  "per_session": [
+   0.8086,
+   0.687,
+   0.7568
+  ]
+ },
+ {
+  "members": [
+   "jdarc_1",
+   "masiha_1",
+   "ours_s0",
+   "ours_s1"
+  ],
+  "r2": 0.751,
+  "per_session": [
+   0.8062,
+   0.6829,
+   0.764
+  ]
+ },
+ {
+  "members": [
+   "jdarc_1",
+   "masiha_1",
+   "ours_s0",
+   "smallwave_1"
+  ],
+  "r2": 0.7562,
+  "per_session": [
+   0.8094,
+   0.6817,
+   0.7774
+  ]
+ },
+ {
+  "members": [
+   "jdarc_1",
+   "masiha_1",
+   "ours_s1",
+   "smallwave_1"
+  ],
+  "r2": 0.7435,
+  "per_session": [
+   0.7956,
+   0.6703,
+   0.7647
+  ]
+ },
+ {
+  "members": [
+   "jdarc_1",
+   "ours_s0",
+   "ours_s1",
+   "smallwave_1"
+  ],
+  "r2": 0.7519,
+  "per_session": [
+   0.8064,
+   0.6835,
+   0.7659
+  ]
+ },
+ {
+  "members": [
+   "masiha_1",
+   "ours_s0",
+   "ours_s1",
+   "smallwave_1"
+  ],
+  "r2": 0.7527,
+  "per_session": [
+   0.8087,
+   0.6877,
+   0.7616
+  ]
+ }
+]
